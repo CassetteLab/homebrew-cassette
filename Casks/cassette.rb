@@ -1,6 +1,6 @@
 cask "cassette" do
-  version "1.12.0"
-  sha256 "fb8e85c186b202a8a1761314b8b1a3c7d4e8b15807ab031b9363c82142f6e73c"
+  version "1.13.0"
+  sha256 "e64bb3f93e2415fdba18a74ffc7ecb4effb2f389660d627972abf217652f7305"
 
   url "https://github.com/CassetteLab/cassette/releases/download/v#{version}/Cassette-#{version}.dmg",
       verified: "github.com/CassetteLab/cassette/"
